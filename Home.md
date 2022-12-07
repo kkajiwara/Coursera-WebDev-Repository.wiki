@@ -1,4 +1,4 @@
-#Welcome to the Coursera-WebDev-Repository wiki!
+# Welcome to the Coursera-WebDev-Repository wiki!
 
-This repository was made as part of a web development course.
+### This repository was made as part of a web development course.
 
